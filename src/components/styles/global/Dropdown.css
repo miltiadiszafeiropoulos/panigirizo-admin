@@ -1,0 +1,179 @@
+:root {
+    --black: black;
+  }
+  
+  /* reset */
+  .IconButton {
+    all: unset;
+  }
+  
+  .DropdownMenuContent,
+  .DropdownMenuSubContent {
+    min-width: 220px;
+    background-color: #0072CE;
+    border-radius: 6px;
+    padding: 12px;
+    box-shadow: 0px 10px 38px -10px rgba(22, 23, 24, 0.35),;
+    animation-duration: 400ms;
+    animation-timing-function: cubic-bezier(0.16, 1, 0.3, 1);
+    will-change: transform, opacity;
+    z-index: 9999;
+    margin-right: 50px;
+  }
+  .DropdownMenuContent[data-side='top'],
+  .DropdownMenuSubContent[data-side='top'] {
+    animation-name: slideDownAndFade;
+  }
+  .DropdownMenuContent[data-side='right'],
+  .DropdownMenuSubContent[data-side='right'] {
+    animation-name: slideLeftAndFade;
+  }
+  .DropdownMenuContent[data-side='bottom'],
+  .DropdownMenuSubContent[data-side='bottom'] {
+    animation-name: slideUpAndFade;
+  }
+  .DropdownMenuContent[data-side='left'],
+  .DropdownMenuSubContent[data-side='left'] {
+    animation-name: slideRightAndFade;
+  }
+  
+  .DropdownMenuItem,
+  .DropdownMenuCheckboxItem,
+  .DropdownMenuRadioItem,
+  .DropdownMenuSubTrigger {
+    font-size: 14.5px;
+    line-height: 1;
+    color: var(--black);
+    font-weight: 700;
+    border-radius: 3px;
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+    height: 25px;
+    padding: 0 5px;
+    position: relative;
+    padding-left: 25px;
+    user-select: none;
+    outline: none;
+  }
+
+  .DropdownMenuItem span:hover, 
+  .DropdownMenuItem:hover,
+  .DropdownMenuRadioItem span:hover, 
+  .DropdownMenuSubTrigger span:hover, 
+  .DropdownMenuCheckboxItem span:hover{
+    color: black !important;
+  }
+  /* ... (rest of the styles remain unchanged) ... */
+  
+  .IconButton {
+    font-family: inherit;
+    border-radius: 100%;
+    height: 35px;
+    width: 35px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    color: black;
+    background-color: white;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.7);
+  }
+  .IconButton:hover {
+    background-color: black;
+    color:black;
+  }
+  .IconButton:focus {
+    box-shadow: 0 0 0 2px var(--black);
+  }
+  
+  .RightSlot {
+    margin-left: auto;
+    padding-left: 20px;
+    color: var(--black);
+  }
+
+  
+  @keyframes slideUpAndFade {
+    from {
+      opacity: 0;
+      transform: translateY(2px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  
+  @keyframes slideRightAndFade {
+    from {
+      opacity: 0;
+      transform: translateX(-2px);
+    }
+    to {
+      opacity: 1;
+      transform: translateX(0);
+    }
+  }
+  
+  @keyframes slideDownAndFade {
+    from {
+      opacity: 0;
+      transform: translateY(-2px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  
+  @keyframes slideLeftAndFade {
+    from {
+      opacity: 0;
+      transform: translateX(2px);
+    }
+    to {
+      opacity: 1;
+      transform: translateX(0);
+    }
+  }
+  
+
+
+  .insideonomakinito{
+    text-overflow: ellipsis;
+    overflow: hidden;
+    white-space: nowrap;
+    display: flex;
+    align-items: center;
+  }
+
+
+  .insidedivkinito{
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    padding-right: 1em;
+  }
+
+
+  .insideimgkinito{
+    height: 40px;
+    width: 40px;
+    border: 1px solid;
+    border-radius: 9999px;
+    margin-right: 1em;
+  }
+  @media screen and (max-width:800px){
+    .insideimgkinito{
+      margin-right: 0;
+    }
+  }
+
+
+  .DropdownMenuSeparator {
+    height: 1px;
+    background-color: var(--black);
+    margin: 5px;
+  }
+ 

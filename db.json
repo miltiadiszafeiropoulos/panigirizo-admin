@@ -1,0 +1,82 @@
+{
+  "AccountInfo": {
+    "id": "1",
+    "name": "Test User",
+    "email": "test@example.com",
+    "password": "test"
+  },
+    "festivals": [
+    {
+      "id": 1,
+      "title": "Athens Street Food Festival",
+      "description": "A celebration of street food from around the world, held in the heart of Athens.",
+      "date": "2025-05-12",
+      "time": "12:00",
+      "category": "Γλέντια & Εκδηλώσεις συλλόγων",
+      "image": "https://picsum.photos/seed/athens/400/300",
+      "position": [37.9838, 23.7275],
+      "location": "Athens, Greece",
+      "link": ""
+    },
+    {
+      "id": 2,
+      "title": "Thessaloniki Music Festival",
+      "description": "An annual event showcasing local and international music artists.",
+      "date": "2025-06-20",
+      "time": "18:00",
+      "category": "Στέκια με ζωντανή μουσική",
+      "image": "https://picsum.photos/seed/thessaloniki/400/300",
+      "position": [40.6401, 22.9444],
+      "location": "Thessaloniki, Greece",
+      "link": ""
+    },
+    {
+      "id": 3,
+      "title": "Patras Carnival",
+      "description": "One of Europe’s largest carnivals with parades, costumes, and music.",
+      "date": "2025-02-28",
+      "time": "15:00",
+      "category": "Πανηγύρια",
+      "image": "https://picsum.photos/seed/patras/400/300",
+      "position": [38.2466, 21.7346],
+      "location": "Patras, Greece",
+      "link": ""
+    },
+    {
+      "id": 4,
+      "title": "Chania Jazz Festival",
+      "description": "Το Σάββατο 5 Ιουλίου στις 19:00 θα διεξαχθεί η αναβίωση παραδοσιακού γάμου …",
+      "date": "2025-09-17",
+      "time": "20:00",
+      "category": "Στέκια με ζωντανή μουσική",
+      "image": "https://picsum.photos/seed/chania/400/300",
+      "position": [35.516, 24.018],
+      "location": "Chania, Crete, Greece",
+      "link": ""
+    },
+    {
+      "id": 5,
+      "title": "Heraklion Wine Festival",
+      "description": "Taste the best wines of Crete with local delicacies.",
+      "date": "2025-09-14",
+      "time": "17:00",
+      "category": "Γλέντια & Εκδηλώσεις συλλόγων",
+      "image": "https://picsum.photos/seed/heraklion/400/300",
+      "position": [35.3387, 25.1442],
+      "location": "Heraklion, Crete, Greece",
+      "link": ""
+    },
+    {
+      "id": 6,
+      "title": "Rhodes Medieval Festival",
+      "description": "Step back in time with medieval games, costumes, and music.",
+      "date": "2025-09-20",
+      "time": "14:00",
+      "category": "Ήθη & Έθιμα",
+      "image": "https://picsum.photos/seed/rhodes/400/300",
+      "position": [36.434, 28.217],
+      "location": "Rhodes, Greece",
+      "link": ""
+    }
+  ]
+}
